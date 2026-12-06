@@ -1,0 +1,79 @@
+/* コーデ記録 Web サイト共通スタイル。
+   色はアプリのトークン（地色 #F7F6F3、文字 #1C1B19、アクセント #55663F）に合わせる。 */
+:root {
+  --accent: #55663F;
+  --accent-dark: #435132;
+  --bg: #F7F6F3;
+  --paper: #FFFFFF;
+  --text: #1C1B19;
+  --text-sub: #5F5D58;
+  --hairline: #E3E0DA;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+  -webkit-text-size-adjust: 100%;
+}
+
+header {
+  background: var(--paper);
+  border-bottom: 1px solid var(--hairline);
+  padding: 16px 24px;
+}
+
+header .site-name {
+  color: var(--text);
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  font-weight: 600;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+h1 {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  font-size: 28px;
+  line-height: 1.4;
+}
+
+h2 {
+  font-size: 20px;
+  margin-top: 2.5em;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+h3 {
+  font-size: 16px;
+  margin-top: 2em;
+}
+
+a { color: var(--accent); }
+a:hover { color: var(--accent-dark); }
+
+li { margin-bottom: 0.4em; }
+
+.lead { color: var(--text-sub); font-size: 16px; }
+
+.dates { margin-top: 3em; color: var(--text-sub); }
+
+footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+  color: var(--text-sub);
+  font-size: 13px;
+  border-top: 1px solid var(--hairline);
+}
+footer a { color: var(--text-sub); }
