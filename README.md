@@ -1,6 +1,6 @@
 # outfit-log-lp
 
-iPhone 向けアプリ「コーデ記録」の Web サイト。
+iPhone 向けアプリ「MATOROKU」の Web サイト。
 
 - 公開 URL: https://outfitlog.zoelab.jp/
 - ホスティング: GitHub Pages(main ブランチ / ルート)+ カスタムドメイン(`CNAME` ファイル)
